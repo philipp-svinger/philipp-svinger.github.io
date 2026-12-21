@@ -106,7 +106,7 @@
       font-weight: 500;
     }
 
-    .paper-links a:hover {
+    .paper-links a[href]:hover {
       background: #d4e3f5;
     }
 
@@ -272,6 +272,22 @@
 
 <section id="publications">
   <h2>Publications and Preprints</h2>
+
+  <div class="paper">
+    <strong>Optimal regularity of the free boundary for parabolic nonlocal obstacle problems</strong><br>
+    Philipp Svinger and Marvin Weidner (2026)
+
+    <div class="paper-links">
+      <a>arXiv</a>
+      <a>PDF</a>
+    </div>
+
+    <button class="toggle-link" onclick="toggleAbstract('abs3')">▶ Abstract</button>
+
+    <div id="abs3" class="abstract">
+      We study higher regularity of the free boundary in the parabolic nonlocal obstacle problem for general $2s$-stable operators with $s \in (1/2,1)$. We show that, for smooth obstacles and smooth kernels, the free boundary is $C^\infty$ in space and $C^{5/2}$ in time near regular points. Moreover, we construct a counterexample showing that the free boundary is in general not better than $C^{5/2}$ in time. The lack of smoothness in time near regular points is a purely nonlocal phenomenon. In fact, we establish a criterion for smoothness of the free boundary near a regular point based on the absence of singular points near the corresponding time slice.
+    </div>
+  </div>
 
   <div class="paper">
     <strong>Dirichlet heat kernel estimates for parabolic nonlocal equations</strong><br>
